@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Customer Analysis AI - Input</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="background-glow"></div>
+    <div class="main-container">
+        <div class="info-panel">
+            <div class="logo">💡</div>
+            <h1>Customer Analysis AI</h1>
+            <p>A multi-model AI performing Clustering, Regression, and Classification to provide a 360° view of customer behavior.</p>
+        </div>
+        <div class="form-panel">
+            <h2>Enter Customer Details</h2>
+            <form id="prediction-form">
+                <div class="form-row">
+                    <div class="form-group"><label for="CreditScore">Credit Score</label><input type="number" id="CreditScore" placeholder="e.g., 650" required></div>
+                    <div class="form-group"><label for="Age">Age</label><input type="number" id="Age" placeholder="e.g., 40" required></div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group"><label for="Geography">Geography</label><select id="Geography"><option>France</option><option>Germany</option><option>Spain</option></select></div>
+                    <div class="form-group"><label for="Gender">Gender</label><select id="Gender"><option>Male</option><option>Female</option></select></div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group"><label for="Tenure">Tenure (Years)</label><input type="number" id="Tenure" placeholder="e.g., 3" required></div>
+                    <div class="form-group"><label for="NumOfProducts">Number of Products</label><select id="NumOfProducts"><option>1</option><option>2</option><option>3</option><option>4</option></select></div>
+                </div>
+                <div class="form-group">
+                    <label for="Balance">Balance</label>
+                    <input type="number" id="Balance" placeholder="e.g., 60000" step="1000" required>
+                </div>
+                <div class="form-row">
+                    <div class="form-group"><label for="HasCrCard">Has Credit Card?</label><select id="HasCrCard"><option value="1">Yes</option><option value="0">No</option></select></div>
+                    <div class="form-group"><label for="IsActiveMember">Is Active Member?</label><select id="IsActiveMember"><option value="1">Yes</option><option value="0">No</option></select></div>
+                </div>
+                <button type="submit">Analyze Customer</button>
+            </form>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

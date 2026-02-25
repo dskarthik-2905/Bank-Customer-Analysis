@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Customer Analysis AI - Results</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="background-glow"></div>
+    <div class="results-container">
+        <h1>Analysis Results</h1>
+        <p class="subtitle">Comprehensive AI-driven insights for the selected customer.</p>
+        
+        <div class="results-grid">
+            <!-- Classification Result -->
+            <div id="classification-card" class="result-card main-prediction">
+                <h2 class="result-title">Churn Prediction (Classification)</h2>
+                <div id="classification-result" class="result-value">Loading...</div>
+            </div>
+            <!-- Clustering Result -->
+            <div class="result-card">
+                <h2 class="result-title">Customer Segment (Clustering)</h2>
+                <div id="clustering-result" class="result-value">Loading...</div>
+            </div>
+            <!-- Regression Result -->
+            <div class="result-card">
+                <h2 class="result-title">Estimated Salary (Regression)</h2>
+                <div id="regression-result" class="result-value">Loading...</div>
+            </div>
+        </div>
+
+        <div id="conclusion-box" class="result-card hidden">
+            <h2 class="result-title">Final Conclusion</h2>
+            <p id="conclusion-text"></p>
+        </div>
+
+        <a href="index.html" class="back-button">Analyze Another Customer</a>
+    </div>
+    <script src="results.js"></script>
+</body>
+</html>
